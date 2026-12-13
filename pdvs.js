@@ -218,16 +218,16 @@ let pdvsJson = [
         link: 'http://192.168.60.191:9898/normal.html'
     },
     {
-        name: 'CX 02 - PDV 334',
+        name: 'CX 02 - PDV 432',
         descripion:'Rotisseria',
         img: 'imagens/spazio.jpg',
-        link: 'http://192.168.60.171:9898/normal.html'
+        link: 'http://192.168.60.172:9898/normal.html'
     },
     {
-        name: 'CX 03 - PDV 352',
+        name: 'CX 03 - PDV 431',
         descripion:'Rotisseria',
         img: 'imagens/spazio.jpg',
-        link: 'http://192.168.60.183:9898/normal.html'
+        link: 'http://192.168.60.131:9898/normal.html'
     },
     {
         name: 'CX 04 - PDV 414',
